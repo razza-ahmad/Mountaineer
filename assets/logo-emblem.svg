@@ -1,0 +1,81 @@
+<svg viewBox="0 0 680 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mountaineer Ventures Brand Emblem">
+  <defs>
+    <radialGradient id="mvGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#FF9A2E" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#EA6A12" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="mvSunFill" x1="340" y1="78" x2="340" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD04D" />
+      <stop offset="100%" stop-color="#EA6A12" />
+    </linearGradient>
+    <linearGradient id="mvPeak" x1="160" y1="60" x2="260" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7D1A" />
+      <stop offset="100%" stop-color="#D9530A" />
+    </linearGradient>
+    <linearGradient id="mvCone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9AC92B" />
+      <stop offset="100%" stop-color="#2D6A23" />
+    </linearGradient>
+    <linearGradient id="mvMeadow" x1="340" y1="225" x2="340" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#538D2B" />
+      <stop offset="100%" stop-color="#1E441A" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="340" cy="180" rx="280" ry="155" fill="url(#mvGlow)" />
+  <g stroke="#F49D2A" stroke-width="2.5" stroke-linecap="round" opacity="0.88">
+    <line x1="340" y1="44" x2="340" y2="74" />
+    <line x1="312" y1="49" x2="321" y2="77" />
+    <line x1="368" y1="49" x2="359" y2="77" />
+    <line x1="286" y1="62" x2="303" y2="85" />
+    <line x1="394" y1="62" x2="377" y2="85" />
+    <line x1="265" y1="81" x2="288" y2="99" />
+    <line x1="415" y1="81" x2="392" y2="99" />
+    <line x1="250" y1="104" x2="278" y2="117" />
+    <line x1="430" y1="104" x2="402" y2="117" />
+  </g>
+  <circle cx="340" cy="144" r="49" fill="url(#mvSunFill)" />
+  <path d="M329 135C333 132 337 132 340 136C343 132 347 132 351 135" stroke="#182019" stroke-width="2" stroke-linecap="round" />
+  <path d="M350 123C353 120.5 356 120.5 358.5 123.5C361 120.5 364 120.5 367 123" stroke="#182019" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M98 272L190 66H246L340 202L434 66H490L582 272H98Z" fill="url(#mvPeak)" />
+  <path d="M98 272L216 122L318 242L340 218L362 242L464 122L582 272H98Z" fill="#FFFFFF" />
+  <path d="M216 122L194 176L215 162L233 185L249 161L274 190L216 122Z" fill="#EA6A12" opacity="0.92" />
+  <path d="M464 122L486 176L465 162L447 185L431 161L406 190L464 122Z" fill="#EA6A12" opacity="0.92" />
+  <path d="M100 272C190 226 490 226 580 272C470 256 210 256 100 272Z" fill="url(#mvMeadow)" />
+  <g fill="#123918">
+    <path d="M150 258L165 210L180 258H150Z" />
+    <path d="M148 245L165 198L182 245H148Z" />
+    <path d="M168 254L185 194L202 254H168Z" />
+    <path d="M166 236L185 178L204 236H166Z" />
+    <path d="M478 254L495 194L512 254H478Z" />
+    <path d="M476 236L495 178L514 236H476Z" />
+    <path d="M500 258L515 210L530 258H500Z" />
+    <path d="M498 245L515 198L532 245H498Z" />
+  </g>
+  <g transform="translate(245, 192)">
+    <polygon points="8,24 44,4 94,20 94,48 8,48" fill="#2A2018" />
+    <polygon points="44,4 96,19 92,23 44,9 5,26 3,22" fill="#E8C28B" />
+    <rect x="26" y="21" width="32" height="24" fill="#F9B84A" />
+    <line x1="42" y1="21" x2="42" y2="45" stroke="#36281C" stroke-width="2" />
+    <line x1="26" y1="33" x2="58" y2="33" stroke="#36281C" stroke-width="2" />
+    <rect x="64" y="26" width="24" height="17" fill="#F7A73B" />
+    <line x1="76" y1="26" x2="76" y2="43" stroke="#36281C" stroke-width="1.8" />
+    <rect x="12" y="45" width="84" height="4" fill="#C9995A" />
+  </g>
+  <g transform="translate(366, 212)">
+    <polygon points="0,12 19,2 38,12" fill="#1B3C1E" />
+    <line x1="6" y1="12" x2="6" y2="29" stroke="#1B3C1E" stroke-width="2.2" />
+    <line x1="19" y1="12" x2="19" y2="29" stroke="#1B3C1E" stroke-width="2" />
+    <line x1="32" y1="12" x2="32" y2="29" stroke="#1B3C1E" stroke-width="2.2" />
+    <rect x="3" y="27" width="32" height="3" fill="#264D28" />
+  </g>
+  <path d="M294 260C305 251 312 246 296 240C318 242 332 248 320 261Z" fill="#E9D8AC" opacity="0.9" />
+  <polygon points="184,264 218,195 250,256" fill="url(#mvCone)" />
+  <polygon points="430,256 462,195 496,264" fill="url(#mvCone)" />
+  <path d="M98 273C240 247 440 247 582 273C440 256 240 256 98 273Z" fill="#EA6A12" />
+  <text x="340" y="330" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="52" letter-spacing="4">MOUNTAINEER</text>
+  <polygon points="348,329 356,313 364,329" fill="#EA6A12" opacity="0.9" />
+  <polygon points="118,354 202,352 202,356" fill="#EA6A12" />
+  <text x="340" y="362" text-anchor="middle" fill="#EA6A12" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="23" letter-spacing="10">VENTURES</text>
+  <polygon points="478,352 562,354 478,356" fill="#EA6A12" />
+</svg>

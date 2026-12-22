@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mountaineer Ventures — Architectural Farmhouse Living &amp; Experience Parks</title>
+  <meta name="description" content="Mountaineer Ventures — Modern architectural luxury farmhouses and thoughtfully planned nature experience parks designed in dialogue with the landscape." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-rail" id="progressRail" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-grid">
+      <a href="#top" class="brand" aria-label="Mountaineer Ventures Home">
+        <img src="assets/logo-mark.svg" alt="Mountaineer Ventures Logo" class="brand-mark" width="44" height="30" />
+        <div class="brand-copy">
+          <span class="brand-title">MOUNTAINEER</span>
+          <span class="brand-sub">VENTURES</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#farmhouses">Farmhouses</a>
+        <a href="#park">Experience Park</a>
+        <a href="#site-gallery">Site Media</a>
+        <a href="#process">Process</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#inquire" class="btn btn-solid btn-sm">Start Brief</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#philosophy">Philosophy &amp; Direction</a>
+        <a href="#farmhouses">Luxury Farmhouses</a>
+        <a href="#park">Nature Experience Park</a>
+        <a href="#day-sequence">A Day in the Park</a>
+        <a href="#process">Commitment &amp; Process</a>
+        <a href="#site-gallery">On-Site Aerial &amp; Drone</a>
+        <a href="#inquire" class="btn btn-solid">Prepare Destination Brief</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-slide is-active" data-duration="7000">
+          <img src="assets/hero-mountain-farmhouse.jpg" alt="" class="hero-bg-img" loading="eager" />
+        </div>
+        <div class="hero-slide" data-duration="9000">
+          <video class="hero-bg-video" muted loop playsinline preload="metadata" poster="assets/site/site-lake-panorama.jpeg">
+            <source src="assets/site/site-aerial-video-1.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-meta-bar">
+          <span class="mono-tag">ARCHITECTURAL PROFILE // 2026</span>
+          <span class="mono-tag">LUXURY FARMHOUSES &bull; NATURE LIVING &bull; EXPERIENCE PARKS</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              SPACES BUILT<br />
+              FOR QUIET<br />
+              HORIZONS.
+            </h1>
+            <p class="hero-lead">
+              Mountaineer Ventures pairs disciplined architectural second homes with open-air experience parks—destinations engineered around light, terrain, and unhurried living.
+            </p>
+            <div class="hero-actions">
+              <a href="#farmhouses" class="btn btn-solid">Explore Farmhouses</a>
+              <a href="#park" class="btn btn-ghost">Experience Park</a>
+            </div>
+
+            <dl class="hero-specs">
+              <div class="spec-cell">
+                <dt>VERTICAL 01</dt>
+                <dd>Private Luxury Farmhouses</dd>
+              </div>
+              <div class="spec-cell">
+                <dt>VERTICAL 02</dt>
+                <dd>Nature Experience Parks</dd>
+              </div>
+              <div class="spec-cell">
+                <dt>APPROACH</dt>
+                <dd>Landscape-First Planning</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Interactive Architectural Blueprint Panel -->
+          <div class="blueprint-panel">
+            <div class="blueprint-toolbar">
+              <span class="mono-tag" id="blueprintLabel">VIEW 01 // ELEVATION &amp; RIDGE</span>
+              <div class="blueprint-tabs" role="tablist" aria-label="Architectural Drawing Views">
+                <button type="button" class="bp-tab active" data-view="elevation" role="tab" aria-selected="true">Elevation</button>
+                <button type="button" class="bp-tab" data-view="plan" role="tab" aria-selected="false">Site Plan</button>
+                <button type="button" class="bp-tab" data-view="contour" role="tab" aria-selected="false">Contours</button>
+              </div>
+            </div>
+
+            <div class="blueprint-stage">
+              <!-- Elevation View -->
+              <svg class="bp-svg active" data-bp="elevation" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minimalist architectural elevation drawing of a cantilevered farmhouse against mountain ridges">
+                <g stroke="#242424" stroke-width="1">
+                  <line x1="0" y1="70" x2="600" y2="70" />
+                  <line x1="0" y1="140" x2="600" y2="140" />
+                  <line x1="0" y1="210" x2="600" y2="210" />
+                  <line x1="0" y1="280" x2="600" y2="280" />
+                  <line x1="0" y1="350" x2="600" y2="350" />
+                  <line x1="120" y1="0" x2="120" y2="420" />
+                  <line x1="240" y1="0" x2="240" y2="420" />
+                  <line x1="360" y1="0" x2="360" y2="420" />
+                  <line x1="480" y1="0" x2="480" y2="420" />
+                </g>
+                <!-- Mountain Ridges -->
+                <path d="M20 315L155 118L268 242L374 88L580 315" stroke="#6E6E6A" stroke-width="1.4" stroke-dasharray="4 4" />
+                <path d="M70 315L220 158L325 268L440 135L560 315" stroke="#A3A39E" stroke-width="1" />
+                <!-- Sun / Orientation Marker -->
+                <circle cx="472" cy="96" r="24" stroke="#FFFFFF" stroke-width="1.2" />
+                <line x1="472" y1="62" x2="472" y2="130" stroke="#4A4A48" stroke-width="1" />
+                <line x1="438" y1="96" x2="506" y2="96" stroke="#4A4A48" stroke-width="1" />
+                <!-- Architectural Farmhouse Massing -->
+                <rect x="132" y="232" width="236" height="68" fill="#0D0D0D" stroke="#FFFFFF" stroke-width="1.8" />
+                <rect x="278" y="198" width="166" height="34" fill="#141414" stroke="#FFFFFF" stroke-width="1.8" />
+                <!-- Cantilever Slab -->
+                <line x1="112" y1="232" x2="468" y2="232" stroke="#FFFFFF" stroke-width="3" />
+                <line x1="262" y1="198" x2="462" y2="198" stroke="#FFFFFF" stroke-width="2.5" />
+                <!-- Floor-to-ceiling Glazing Mullions -->
+                <g stroke="#9E9E98" stroke-width="1.2">
+                  <line x1="168" y1="232" x2="168" y2="300" />
+                  <line x1="204" y1="232" x2="204" y2="300" />
+                  <line x1="240" y1="232" x2="240" y2="300" />
+                  <line x1="276" y1="232" x2="276" y2="300" />
+                  <line x1="312" y1="232" x2="312" y2="300" />
+                  <line x1="314" y1="198" x2="314" y2="232" />
+                  <line x1="354" y1="198" x2="354" y2="232" />
+                  <line x1="394" y1="198" x2="394" y2="232" />
+                </g>
+                <!-- Plinth & Horizon -->
+                <rect x="96" y="300" width="390" height="15" fill="#1F1F1F" stroke="#FFFFFF" stroke-width="1.2" />
+                <line x1="20" y1="315" x2="580" y2="315" stroke="#FFFFFF" stroke-width="2" />
+                <!-- Dimension Callouts -->
+                <g fill="#9E9E98" font-family="IBM Plex Mono, monospace" font-size="10">
+                  <text x="132" y="346">DECK +0.00</text>
+                  <text x="378" y="188">ROOF +6.40M</text>
+                  <text x="36" y="42">N 30°19' // ORIENTATION: SOUTH-EAST</text>
+                </g>
+              </svg>
+
+              <!-- Site Plan View -->
+              <svg class="bp-svg" data-bp="plan" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architectural site plan showing farmhouse courtyard, private garden, and perimeter trail connection">
+                <g stroke="#242424" stroke-width="1">
+                  <line x1="0" y1="70" x2="600" y2="70" />
+                  <line x1="0" y1="140" x2="600" y2="140" />
+                  <line x1="0" y1="210" x2="600" y2="210" />
+                  <line x1="0" y1="280" x2="600" y2="280" />
+                  <line x1="0" y1="350" x2="600" y2="350" />
+                  <line x1="120" y1="0" x2="120" y2="420" />
+                  <line x1="240" y1="0" x2="240" y2="420" />
+                  <line x1="360" y1="0" x2="360" y2="420" />
+                  <line x1="480" y1="0" x2="480" y2="420" />
+                </g>
+                <!-- Plot Boundary -->
+                <rect x="64" y="54" width="472" height="312" stroke="#6E6E6A" stroke-width="1.2" stroke-dasharray="6 4" />
+                <!-- Main Living Wing -->
+                <rect x="130" y="110" width="210" height="82" fill="#141414" stroke="#FFFFFF" stroke-width="2" />
+                <!-- Sleeping Wing -->
+                <rect x="280" y="192" width="120" height="114" fill="#141414" stroke="#FFFFFF" stroke-width="2" />
+                <!-- Courtyard & Reflecting Deck -->
+                <rect x="130" y="192" width="150" height="114" stroke="#9E9E98" stroke-width="1.2" />
+                <rect x="155" y="216" width="100" height="66" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="3 3" />
+                <!-- Tree Canopies -->
+                <circle cx="98" cy="108" r="18" stroke="#8C8C87" stroke-width="1.2" />
+                <circle cx="98" cy="108" r="3" fill="#FFFFFF" />
+                <circle cx="468" cy="128" r="24" stroke="#8C8C87" stroke-width="1.2" />
+                <circle cx="468" cy="128" r="3" fill="#FFFFFF" />
+                <circle cx="456" cy="296" r="20" stroke="#8C8C87" stroke-width="1.2" />
+                <circle cx="456" cy="296" r="3" fill="#FFFFFF" />
+                <!-- Discovery Trail Arc -->
+                <path d="M64 330C180 350 390 342 536 276" stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="5 5" />
+                <g fill="#B3B3AD" font-family="IBM Plex Mono, monospace" font-size="10">
+                  <text x="148" y="154">LIVING PAVILION</text>
+                  <text x="294" y="252">SUITES</text>
+                  <text x="158" y="252">COURTYARD</text>
+                  <text x="74" y="42">SITE BOUNDARY // INDOOR–OUTDOOR AXIS</text>
+                </g>
+              </svg>
+
+              <!-- Contour View -->
+              <svg class="bp-svg" data-bp="contour" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Topographic contour map highlighting natural elevation lines and park trail nodes">
+                <g stroke="#5C5C58" stroke-width="1.1">
+                  <path d="M-20 350C110 310 210 335 320 275C430 215 510 245 620 190" />
+                  <path d="M-20 310C120 275 225 292 330 232C435 172 515 200 620 148" />
+                  <path d="M-20 270C130 235 235 248 340 190C445 132 520 160 620 110" />
+                  <path d="M-20 230C135 190 245 204 352 146C458 88 530 115 620 72" />
+                  <path d="M-20 185C145 145 255 156 365 102C460 55 540 72 620 38" />
+                  <path d="M40 395C165 360 270 375 375 318C475 264 535 292 620 242" />
+                </g>
+                <!-- Park Trail & Nodes -->
+                <path d="M90 340C170 280 235 290 295 210C350 138 425 162 495 104" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="90" cy="340" r="6" fill="#0D0D0D" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="295" cy="210" r="6" fill="#0D0D0D" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="495" cy="104" r="6" fill="#FFFFFF" />
+                <g fill="#E5E5E0" font-family="IBM Plex Mono, monospace" font-size="10">
+                  <text x="104" y="344">01 ARRIVAL TRAILHEAD</text>
+                  <text x="309" y="214">02 RIDGE OVERLOOK</text>
+                  <text x="415" y="90">03 SANCTUARY ZONE</text>
+                  <text x="36" y="42">TOPOGRAPHIC RELIEF // INTERVAL 2.5M</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // Philosophy & Direction -->
+    <section id="philosophy" class="section section-light">
+      <div class="container">
+        <div class="section-top">
+          <span class="section-index">PHILOSOPHY &amp; DIRECTION</span>
+          <h2 class="section-title">A disciplined way to belong to nature.</h2>
+        </div>
+
+        <div class="editorial-split">
+          <div class="editorial-statement">
+            <h3>More than a farmhouse.<br />A considered architecture of escape.</h3>
+            <p>
+              Mountaineer Ventures brings together thoughtfully planned luxury farmhouses and nature-led experience parks—built for people who value quiet space, architectural clarity, and enduring connection with the land.
+            </p>
+            <div class="tag-strip">
+              <span>Slow Down</span>
+              <span>Reconnect</span>
+              <span>Make Memories</span>
+            </div>
+          </div>
+
+          <div class="editorial-facts">
+            <div class="fact-block">
+              <span class="mono-label">WHO WE ARE</span>
+              <p>A nature-first development and destination concept built around space, comfort, and discovery—where contemporary living sits quietly inside its terrain.</p>
+            </div>
+            <div class="fact-block">
+              <span class="mono-label">OUR APPROACH</span>
+              <p>Thoughtful planning. Responsible development. Memorable experiences shaped around quality and long-term care.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="editorial-plate">
+          <div class="plate-frame">
+            <img src="assets/philosophy-landscape.jpg" alt="Minimalist concrete and timber pavilion nestled into a misty mountain meadow along a stone path" loading="lazy" />
+          </div>
+          <figcaption class="plate-caption">
+            <span class="mono-label">PLATE 01 // LANDSCAPE-FIRST INTEGRATION</span>
+            <span class="mono-label">LOW-PROFILE MASSING &bull; NATIVE CONTOURS</span>
+          </figcaption>
+        </figure>
+
+        <div class="matrix-3">
+          <article class="matrix-cell">
+            <span class="mono-label">01 / VISION</span>
+            <h4>Harmonious Destinations</h4>
+            <p>Shape inspiring nature destinations where modern architecture, wellbeing, and outdoor discovery coexist without visual noise.</p>
+          </article>
+
+          <article class="matrix-cell">
+            <span class="mono-label">02 / MISSION</span>
+            <h4>Built for Longevity</h4>
+            <p>Plan and develop considered farmhouse spaces and engaging nature experiences prioritized around quality, safety, and long-term value.</p>
+          </article>
+
+          <article class="matrix-cell">
+            <span class="mono-label">03 / VALUES</span>
+            <h4>Five Core Principles</h4>
+            <ul class="clean-list">
+              <li>Respect for natural terrain</li>
+              <li>Thoughtful architectural design</li>
+              <li>Honest, transparent communication</li>
+              <li>Enduring guest comfort</li>
+              <li>Responsible, measured growth</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // Vertical One: Luxury Farmhouses -->
+    <section id="farmhouses" class="section section-dark">
+      <div class="container">
+        <div class="section-top">
+          <span class="section-index">VERTICAL ONE &mdash; LUXURY FARMHOUSES</span>
+          <h2 class="section-title">Private retreats framed by open space.</h2>
+          <p class="section-desc">
+            Every farmhouse typology is calibrated to light, wind, and sightlines—offering the freedom of private land alongside the precision of a modern residence.
+          </p>
+        </div>
+
+        <!-- Interactive Typology Switcher -->
+        <div class="typology-box">
+          <div class="typology-tabs" role="tablist" aria-label="Farmhouse Architectural Concepts">
+            <button type="button" class="typo-tab active" data-typo="pavilion" role="tab" aria-selected="true">
+              <span class="typo-num">A1</span>
+              <span class="typo-name">Glass Pavilion</span>
+            </button>
+            <button type="button" class="typo-tab" data-typo="courtyard" role="tab" aria-selected="false">
+              <span class="typo-num">A2</span>
+              <span class="typo-name">Courtyard Estate</span>
+            </button>
+            <button type="button" class="typo-tab" data-typo="ridge" role="tab" aria-selected="false">
+              <span class="typo-num">A3</span>
+              <span class="typo-name">Ridge Sanctuary</span>
+            </button>
+          </div>
+
+          <div class="typology-content">
+            <div class="typology-media">
+              <figure class="typo-photo-wrap">
+                <img id="typoImage" src="assets/farmhouse-pavilion.jpg" alt="The Glass Pavilion — modern two-story glass and timber luxury farmhouse illuminated at dusk beside an infinity pool and lawn" loading="lazy" />
+                <figcaption class="typo-photo-cap" id="typoCaption">RENDER A1 // DUSK ELEVATION</figcaption>
+              </figure>
+              <div class="typology-diagram" id="typologyDiagram">
+                <!-- Populated/updated dynamically or toggled -->
+                <svg viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" id="typoSvg" aria-label="Farmhouse architectural floorplan schematic">
+                  <rect x="20" y="20" width="380" height="220" stroke="#2D2D2A" stroke-width="1" />
+                  <rect x="65" y="65" width="290" height="90" stroke="#FFFFFF" stroke-width="2" />
+                  <line x1="165" y1="65" x2="165" y2="155" stroke="#6E6E6A" stroke-width="1.2" />
+                  <line x1="265" y1="65" x2="265" y2="155" stroke="#6E6E6A" stroke-width="1.2" />
+                  <rect x="65" y="155" width="290" height="45" stroke="#8C8C87" stroke-width="1" stroke-dasharray="4 4" />
+                  <text x="80" y="114" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="11">GREAT ROOM</text>
+                  <text x="184" y="114" fill="#B3B3AD" font-family="IBM Plex Mono, monospace" font-size="11">KITCHEN</text>
+                  <text x="284" y="114" fill="#B3B3AD" font-family="IBM Plex Mono, monospace" font-size="11">SUITE</text>
+                  <text x="148" y="182" fill="#9E9E98" font-family="IBM Plex Mono, monospace" font-size="10">COVERED VERANDA &amp; LAWN</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="typology-details">
+              <span class="mono-label" id="typoTag">CONCEPT A1 // LINEAR INDOOR-OUTDOOR</span>
+              <h3 id="typoTitle">The Glass Pavilion</h3>
+              <p id="typoDesc">
+                A single-level linear plan opening along the full length of a shaded timber deck, maximizing panoramic mountain views, cross-ventilation, and effortless outdoor entertaining.
+              </p>
+              <ul class="spec-bullets" id="typoBullets">
+                <li>Full-height glazing along primary landscape axis</li>
+                <li>Deep cantilevered roof overhangs for passive cooling</li>
+                <li>Dedicated private garden lawn and fire-pit terrace</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Pillars of Farmhouse Design -->
+        <div class="pillars-grid">
+          <article class="pillar-item">
+            <span class="mono-label">01 // SITE</span>
+            <h4>Landscape First</h4>
+            <p>Orient every room toward natural sightlines, existing trees, and daylight rhythms.</p>
+          </article>
+          <article class="pillar-item">
+            <span class="mono-label">02 // SPACE</span>
+            <h4>Contemporary Comfort</h4>
+            <p>Clean spatial planning across bedrooms, kitchens, and open social living quarters.</p>
+          </article>
+          <article class="pillar-item">
+            <span class="mono-label">03 // GROUNDS</span>
+            <h4>Private Outdoors</h4>
+            <p>Shaded decks, gardens, and quiet sit-outs that turn the outdoors into an everyday room.</p>
+          </article>
+          <article class="pillar-item">
+            <span class="mono-label">04 // CRAFT</span>
+            <h4>Detail &amp; Materiality</h4>
+            <p>Stone, timber, and architectural concrete chosen for weathering gracefully over decades.</p>
+          </article>
+        </div>
+
+        <div class="value-strip">
+          <div class="value-head">
+            <span class="mono-label">SECOND-HOME VALUE</span>
+            <h3>Designed for moments that stay.</h3>
+          </div>
+          <div class="value-items">
+            <div><strong>Family Time</strong><span>Room for unhurried weekends and gatherings.</span></div>
+            <div><strong>Wellbeing</strong><span>Clean air, quiet mornings, and restorative pace.</span></div>
+            <div><strong>Personal Escape</strong><span>Step outside routine whenever needed.</span></div>
+            <div><strong>Flexible Living</strong><span>Plans that adapt across seasons and generations.</span></div>
+          </div>
+        </div>
+
+        <p class="footnote-line">
+          Every site is unique. Final architecture, specifications, and amenities are tailored to land topography, statutory approvals, and client brief.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 // Vertical Two: Nature Experience Park -->
+    <section id="park" class="section section-light">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <span class="section-index">VERTICAL TWO &mdash; EXPERIENCE PARK</span>
+            <h2 class="section-title">The Nature Experience Park</h2>
+            <p class="section-desc">
+              A modular outdoor destination built for families, teams, and explorers—where architecture steps back and every trail invites discovery.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter Park Experience Zones">
+            <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All Zones (6)</button>
+            <button type="button" class="filter-chip" data-filter="active" role="tab" aria-selected="false">Active &amp; Play</button>
+            <button type="button" class="filter-chip" data-filter="calm" role="tab" aria-selected="false">Nature &amp; Wellness</button>
+            <button type="button" class="filter-chip" data-filter="social" role="tab" aria-selected="false">Community</button>
+          </div>
+        </div>
+
+        <div class="zones-grid" id="zonesGrid">
+          <article class="zone-tile" data-category="active">
+            <div class="zone-media">
+              <img src="assets/zone-adventure.jpg" alt="Wooden and steel cable suspension bridge spanning deep through a misty evergreen forest" loading="lazy" />
+            </div>
+            <div class="zone-body">
+              <div class="zone-top">
+                <span class="mono-label">ZONE 01</span>
+                <span class="zone-tag">ACTIVE</span>
+              </div>
+              <h3>Adventure &amp; Challenge</h3>
+              <p>Rope courses, climbing structures, obstacle trails, and guided outdoor challenges.</p>
+            </div>
+          </article>
+
+          <article class="zone-tile" data-category="calm">
+            <div class="zone-media">
+              <img src="assets/zone-nature.jpg" alt="Timber boardwalk bridge leading into a lush green forest canopy" loading="lazy" />
+            </div>
+            <div class="zone-body">
+              <div class="zone-top">
+                <span class="mono-label">ZONE 02</span>
+                <span class="zone-tag">NATURE</span>
+              </div>
+              <h3>Nature &amp; Discovery</h3>
+              <p>Botanical trails, birdwatching hides, butterfly habitats, and eco-learning paths.</p>
+            </div>
+          </article>
+
+          <article class="zone-tile" data-category="active social">
+            <div class="zone-media">
+              <img src="assets/zone-family.jpg" alt="Family playing badminton on an open green lawn outside a wooden A-frame cabin" loading="lazy" />
+            </div>
+            <div class="zone-body">
+              <div class="zone-top">
+                <span class="mono-label">ZONE 03</span>
+                <span class="zone-tag">FAMILY</span>
+              </div>
+              <h3>Family &amp; Play</h3>
+              <p>Architectural playscapes, open picnic lawns, group games, and multi-age outdoor areas.</p>
+            </div>
+          </article>
+
+          <article class="zone-tile" data-category="calm">
+            <div class="zone-media">
+              <img src="assets/zone-wellness.jpg" alt="Peaceful shaded outdoor lounge and seating area beneath sunlit tree canopies overlooking a quiet lawn" loading="lazy" />
+            </div>
+            <div class="zone-body">
+              <div class="zone-top">
+                <span class="mono-label">ZONE 04</span>
+                <span class="zone-tag">WELLNESS</span>
+              </div>
+              <h3>Wellness &amp; Slow Living</h3>
+              <p>Open-air yoga decks, silent meditation groves, forest bathing, and sunrise overlooks.</p>
+            </div>
+          </article>
+
+          <article class="zone-tile" data-category="active">
+            <div class="zone-media">
+              <img src="assets/zone-water.jpg" alt="Calm tiered forest waterfall cascading over mossy rocks into a reflective natural pool" loading="lazy" />
+            </div>
+            <div class="zone-body">
+              <div class="zone-top">
+                <span class="mono-label">ZONE 05</span>
+                <span class="zone-tag">WATER</span>
+              </div>
+              <h3>Water &amp; Refresh</h3>
+              <p>Nature-integrated splash channels, shallow stream play, and shaded timber decks.</p>
+            </div>
+          </article>
+
+          <article class="zone-tile" data-category="social">
+            <div class="zone-media">
+              <img src="assets/zone-community.jpg" alt="Evening community gathering beneath warm string lights and a timber pergola" loading="lazy" />
+            </div>
+            <div class="zone-body">
+              <div class="zone-top">
+                <span class="mono-label">ZONE 06</span>
+                <span class="zone-tag">COMMUNITY</span>
+              </div>
+              <h3>Events &amp; Community</h3>
+              <p>Amphitheater clearings, corporate retreats, seasonal workshops, and evening gatherings.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="footnote-line light">
+          Zone mix is indicative and calibrated to site suitability, environmental stewardship, engineering review, and safety certification.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 // A Day in the Park -->
+    <section id="day-sequence" class="section section-dark border-top">
+      <div class="container">
+        <div class="section-top">
+          <span class="section-index">GUEST SEQUENCE</span>
+          <h2 class="section-title">A Day in the Park</h2>
+          <p class="section-desc">An intentional rhythm from arrival to dusk.</p>
+        </div>
+
+        <div class="sequence-layout">
+          <div class="sequence-steps" id="sequenceSteps" role="tablist" aria-label="Day in the Park Stages">
+            <button type="button" class="seq-btn active" data-stage="0" role="tab" aria-selected="true">
+              <span class="seq-num">01</span>
+              <span class="seq-name">ARRIVE</span>
+            </button>
+            <button type="button" class="seq-btn" data-stage="1" role="tab" aria-selected="false">
+              <span class="seq-num">02</span>
+              <span class="seq-name">EXPLORE</span>
+            </button>
+            <button type="button" class="seq-btn" data-stage="2" role="tab" aria-selected="false">
+              <span class="seq-num">03</span>
+              <span class="seq-name">PLAY</span>
+            </button>
+            <button type="button" class="seq-btn" data-stage="3" role="tab" aria-selected="false">
+              <span class="seq-num">04</span>
+              <span class="seq-name">UNWIND</span>
+            </button>
+            <button type="button" class="seq-btn" data-stage="4" role="tab" aria-selected="false">
+              <span class="seq-num">05</span>
+              <span class="seq-name">REMEMBER</span>
+            </button>
+          </div>
+
+          <div class="sequence-display" id="sequenceDisplay" aria-live="polite">
+            <div class="sequence-media">
+              <img id="seqImage" src="assets/philosophy-landscape.jpg" alt="Morning arrival stone path leading to a misty mountain pavilion" loading="lazy" />
+              <div class="sequence-scrim" aria-hidden="true"></div>
+            </div>
+            <div class="sequence-copy">
+              <span class="mono-label" id="seqMeta">STAGE 01 // MORNING ARRIVAL</span>
+              <h3 id="seqHeading">A calm threshold into the landscape.</h3>
+              <p id="seqBody">
+                Shaded arrival pavilions, clear wayfinding, and fresh mountain air set an effortless tone before stepping onto the trails.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // Commitment & Process -->
+    <section id="process" class="section section-light">
+      <div class="container">
+        <div class="section-top">
+          <span class="section-index">COMMITMENT &amp; METHODOLOGY</span>
+          <h2 class="section-title">Precision at every milestone.</h2>
+        </div>
+
+        <div class="matrix-3 mb-lg">
+          <article class="matrix-cell">
+            <span class="mono-label">COMMITMENT 01</span>
+            <h4>Land &amp; Context</h4>
+            <p>Read terrain, drainage, microclimate, access, ecology, and local planning frameworks before drawing a single wall.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="mono-label">COMMITMENT 02</span>
+            <h4>Quality &amp; Safety</h4>
+            <p>Partner with qualified structural engineers, landscape architects, and certified outdoor safety specialists.</p>
+          </article>
+          <article class="matrix-cell">
+            <span class="mono-label">COMMITMENT 03</span>
+            <h4>Customer Clarity</h4>
+            <p>Provide clear visibility across project scope, realistic timelines, material specs, costs, and approvals.</p>
+          </article>
+        </div>
+
+        <div class="process-table">
+          <div class="process-item">
+            <span class="p-num">01</span>
+            <span class="p-title">DISCOVER</span>
+            <p class="p-copy">Align on your lifestyle goals, preferred region, land parameters, and investment horizon.</p>
+          </div>
+          <div class="process-item">
+            <span class="p-num">02</span>
+            <span class="p-title">PLAN</span>
+            <p class="p-copy">Evaluate site feasibility, topography, zoning, and conceptual massing directions.</p>
+          </div>
+          <div class="process-item">
+            <span class="p-num">03</span>
+            <span class="p-title">DESIGN</span>
+            <p class="p-copy">Develop architectural drawings, material schedules, and park zone masterplans.</p>
+          </div>
+          <div class="process-item">
+            <span class="p-num">04</span>
+            <span class="p-title">DELIVER</span>
+            <p class="p-copy">Execute construction with disciplined quality checkpoints and milestone reporting.</p>
+          </div>
+          <div class="process-item">
+            <span class="p-num">05</span>
+            <span class="p-title">EXPERIENCE</span>
+            <p class="p-copy">Complete commissioning, handover, and transition into enduring nature living.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- On-Site Aerial & Drone Footage -->
+    <section id="site-gallery" class="section section-dark">
+      <div class="container">
+        <div class="section-top">
+          <span class="section-index">REAL SITE &amp; TOPOGRAPHY</span>
+          <h2 class="section-title">Actual terrain, lake &amp; ridge views.</h2>
+          <p class="section-desc">
+            Unedited drone footage and aerial survey photography captured directly across the valley, reservoir, and surrounding mountain escarpments.
+          </p>
+        </div>
+
+        <div class="video-grid">
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls playsinline preload="metadata" poster="assets/site/site-lake-panorama.jpeg" aria-label="Drone video showcasing the valley, reservoir, and surrounding mountain peaks">
+                <source src="assets/site/site-aerial-video-1.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video playback.
+              </video>
+            </div>
+            <figcaption class="site-media-cap">
+              <span class="mono-label">DRONE FILM // VALLEY &amp; LAKE PANORAMA</span>
+              <span class="mono-label">ON-SITE FOOTAGE</span>
+            </figcaption>
+          </figure>
+
+          <figure class="video-card">
+            <div class="video-frame">
+              <video controls playsinline preload="metadata" poster="assets/site/site-escarpment-peaks.jpeg" aria-label="Drone video sweeping across the mountain escarpment, valley terrain, and approach road">
+                <source src="assets/site/site-aerial-video-2.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video playback.
+              </video>
+            </div>
+            <figcaption class="site-media-cap">
+              <span class="mono-label">DRONE FILM // ESCARPMENT &amp; APPROACH</span>
+              <span class="mono-label">ON-SITE FOOTAGE</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="aerial-grid">
+          <button type="button" class="aerial-card" data-lightbox-src="assets/site/site-lake-panorama.jpeg" data-lightbox-alt="Wide aerial drone view of the calm reservoir, green foothills, and towering layered mountain peak" data-lightbox-cap="AERIAL SURVEY // LAKE &amp; SUMMIT HORIZON">
+            <div class="aerial-frame">
+              <img src="assets/site/site-lake-panorama.jpeg" alt="Wide aerial drone view of the calm reservoir, green foothills, and towering layered mountain peak" loading="lazy" />
+            </div>
+            <div class="site-media-cap">
+              <span class="mono-label">LAKE &amp; SUMMIT HORIZON</span>
+              <span class="mono-label">EXPAND +</span>
+            </div>
+          </button>
+
+          <button type="button" class="aerial-card" data-lightbox-src="assets/site/site-ridge-plateau.jpeg" data-lightbox-alt="Aerial drone photograph of a broad flat-top mountain plateau ridge rising above forested lower slopes" data-lightbox-cap="AERIAL SURVEY // PLATEAU RIDGE &amp; FOOTHILLS">
+            <div class="aerial-frame">
+              <img src="assets/site/site-ridge-plateau.jpeg" alt="Aerial drone photograph of a broad flat-top mountain plateau ridge rising above forested lower slopes" loading="lazy" />
+            </div>
+            <div class="site-media-cap">
+              <span class="mono-label">PLATEAU RIDGE &amp; FOOTHILLS</span>
+              <span class="mono-label">EXPAND +</span>
+            </div>
+          </button>
+
+          <button type="button" class="aerial-card" data-lightbox-src="assets/site/site-valley-terrain.jpeg" data-lightbox-alt="Elevated aerial view of rolling sunlit hills, terraced land parcels, and tree groves looking toward a distant lake" data-lightbox-cap="AERIAL SURVEY // TERRACED VALLEY CONTOURS">
+            <div class="aerial-frame">
+              <img src="assets/site/site-valley-terrain.jpeg" alt="Elevated aerial view of rolling sunlit hills, terraced land parcels, and tree groves looking toward a distant lake" loading="lazy" />
+            </div>
+            <div class="site-media-cap">
+              <span class="mono-label">TERRACED VALLEY CONTOURS</span>
+              <span class="mono-label">EXPAND +</span>
+            </div>
+          </button>
+
+          <button type="button" class="aerial-card" data-lightbox-src="assets/site/site-escarpment-peaks.jpeg" data-lightbox-alt="Wide drone photograph of dramatic layered mountain escarpments with a winding approach road along the lower valley" data-lightbox-cap="AERIAL SURVEY // ESCARPMENT &amp; ACCESS ROAD">
+            <div class="aerial-frame">
+              <img src="assets/site/site-escarpment-peaks.jpeg" alt="Wide drone photograph of dramatic layered mountain escarpments with a winding approach road along the lower valley" loading="lazy" />
+            </div>
+            <div class="site-media-cap">
+              <span class="mono-label">ESCARPMENT &amp; ACCESS ROAD</span>
+              <span class="mono-label">EXPAND +</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Brief Builder -->
+    <section id="inquire" class="section section-dark border-top">
+      <div class="container inquire-grid">
+        <div class="inquire-intro">
+          <span class="section-index">START A CONVERSATION</span>
+          <h2 class="section-title">Let nature become part of your story.</h2>
+          <p class="section-desc">
+            Whether envisioning a private architectural farmhouse or masterplanning a nature experience park, prepare a structured project brief to begin.
+          </p>
+          <figure class="inquire-plate">
+            <img src="assets/farmhouse-courtyard.jpg" alt="Twilight architectural courtyard with dark slatted pergola, glowing water channel, fire pit, and lounge seating" loading="lazy" />
+            <figcaption class="mono-label">STUDY // COURTYARD RESIDENCE AT DUSK</figcaption>
+          </figure>
+          <div class="inquire-mark">
+            <img src="assets/logo-emblem.svg" alt="Mountaineer Ventures brand emblem" class="inquire-logo" loading="lazy" />
+            <div class="inquire-mark-copy">
+              <strong>MOUNTAINEER VENTURES</strong>
+              <span>ARCHITECTURAL FARMHOUSES &amp; EXPERIENCE PARKS</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="brief-panel" id="briefForm">
+          <div class="panel-head">
+            <span class="mono-label">PROJECT BRIEF BUILDER</span>
+            <span class="mono-label">REF // MV-2026</span>
+          </div>
+
+          <div class="form-field">
+            <label>Area of Interest</label>
+            <div class="seg-group" role="radiogroup" aria-label="Area of Interest">
+              <button type="button" class="seg-option active" data-value="Luxury Farmhouse">Luxury Farmhouse</button>
+              <button type="button" class="seg-option" data-value="Experience Park">Experience Park</button>
+              <button type="button" class="seg-option" data-value="Integrated Destination">Integrated Site</button>
+            </div>
+            <input type="hidden" id="interestInput" value="Luxury Farmhouse" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="nameInput">Full Name</label>
+              <input type="text" id="nameInput" placeholder="Aarav Sharma" required />
+            </div>
+            <div class="form-field">
+              <label for="regionInput">Preferred Terrain / Region</label>
+              <input type="text" id="regionInput" placeholder="Foothills, Valley, Ridge" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="notesInput">Project Vision &amp; Scale</label>
+            <textarea id="notesInput" rows="3" placeholder="Share approximate acreage, timeline, or second-home goals..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-solid btn-block">Generate Project Brief</button>
+
+          <div class="brief-output" id="briefOutput" hidden aria-live="polite">
+            <div class="brief-output-head">
+              <span class="mono-label">GENERATED SUMMARY</span>
+              <button type="button" class="copy-btn" id="copyBriefBtn">Copy Text</button>
+            </div>
+            <pre id="briefText"></pre>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col footer-col-brand">
+          <a href="#top" class="footer-brand" aria-label="Mountaineer Ventures Home">
+            <img src="assets/logo-mark.svg" alt="" class="footer-logo" width="38" height="26" aria-hidden="true" />
+            <div class="brand-copy">
+              <span class="brand-title">MOUNTAINEER</span>
+              <span class="brand-sub">VENTURES</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Architectural luxury farmhouses and nature-led experience parks shaped around terrain, light, and unhurried living.
+          </p>
+          <a href="#inquire" class="footer-cta">Prepare a Brief &rarr;</a>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-heading">Navigation</span>
+          <ul class="footer-links">
+            <li><a href="#philosophy">Philosophy</a></li>
+            <li><a href="#farmhouses">Farmhouses</a></li>
+            <li><a href="#park">Experience Park</a></li>
+            <li><a href="#day-sequence">Day Sequence</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#site-gallery">Site Media</a></li>
+            <li><a href="#inquire">Project Brief</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-heading">Verticals</span>
+          <ul class="footer-links">
+            <li><a href="#farmhouses">The Glass Pavilion</a></li>
+            <li><a href="#farmhouses">The Courtyard Estate</a></li>
+            <li><a href="#farmhouses">The Ridge Sanctuary</a></li>
+            <li><a href="#park">Nature Experience Park</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-heading">Contact &amp; Office</span>
+          <div class="footer-contact">
+            <div>
+              <span class="footer-contact-label">Phone</span>
+              <a href="tel:+917977373233" class="footer-contact-link">7977373233</a>
+              <a href="tel:+919920679811" class="footer-contact-link">9920679811</a>
+            </div>
+            <div>
+              <span class="footer-contact-label">Office Address</span>
+              <address class="footer-address">
+                Shop No. 120, Shiva Complex,<br />
+                Sector-19, New Panvel
+              </address>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Mountaineer Ventures. All rights reserved.</span>
+        <span>Profile 2026</span>
+        <a href="#top" class="back-top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="siteLightbox" hidden role="dialog" aria-modal="true" aria-label="Aerial photo viewer">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="mono-label" id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
